@@ -2,7 +2,7 @@
 
 **BrightFalcon** is a fictional company with five departments and 30 employees. I'm building a Windows domain to answer a help desk question. When someone transfers from HR to Finance, how do I prove they can edit Finance files and can no longer open HR records?
 
-**Status · Inventory in progress.** The Proxmox host and Windows 11 client exist. The domain controllers, file server, employee accounts and access tests are planned. No domain results have been recorded yet.
+**Status · Initial inventory complete.** I checked the Proxmox host, reviewed the existing VMs and found that the Windows Server ISO was missing from local storage. [Lab readiness checks](docs/lab-readiness.md) are still underway. My next step is to trace the Windows 11 network path to pfSense. Domain deployment and access tests are planned.
 
 ## The case to follow
 
